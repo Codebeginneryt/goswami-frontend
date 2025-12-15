@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Titillium Web', sans-serif;
+}
+
+@media (max-width: 991px) {
+  body {
+    padding-top: 0px;
+  }
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .display-3 {
+    font-size: 2rem;
+  }
+  
+  .card-body {
+    padding: 1rem;
+  }
+  
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar fixes */
+.navbar-collapse {
+  display: flex !important;
+}
+
+.navbar-collapse.show {
+  display: flex !important;
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    display: none !important;
+  }
+  
+  .navbar-collapse.show {
+    display: flex !important;
+    flex-direction: column;
+  }
+}
+
+/* Ensure nav items are visible */
+.navbar-nav {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 991px) {
+  .navbar-nav {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+.nav-item {
+  display: block;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  color: #333;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #240D8C;
+}
+
+.bg-primary-gradient {
+  background: linear-gradient(135deg, #240D8C 0%, #3011BB 100%);
+}
+
+.bg-secondary-gradient {
+  background: linear-gradient(135deg, #3011BB 0%, #4914DC 100%);
+}
+
+.bg-voyage-gradient {
+  background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 100%);
+}
+
+.input-box {
+  position: relative;
+}
+
+.input-box-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.input-box input,
+.input-box select {
+  padding-left: 45px;
+}
+
+.card-span {
+  transition: transform 0.3s ease;
+}
+
+.card-span:hover {
+  transform: translateY(-5px);
+}
+
